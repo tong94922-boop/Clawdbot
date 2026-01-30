@@ -28,6 +28,7 @@ export type AuthChoice =
   | "minimax"
   | "minimax-api"
   | "minimax-api-lightning"
+  | "deepseek-api-key"
   | "opencode-zen"
   | "github-copilot"
   | "copilot-proxy"
@@ -70,6 +71,7 @@ export type OnboardOptions = {
   zaiApiKey?: string;
   xiaomiApiKey?: string;
   minimaxApiKey?: string;
+  deepseekApiKey?: string;
   syntheticApiKey?: string;
   veniceApiKey?: string;
   opencodeZenApiKey?: string;
